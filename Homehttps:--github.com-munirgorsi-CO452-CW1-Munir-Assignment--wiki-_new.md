@@ -8,10 +8,10 @@ This is the app to store the songs
 
 # Features
 
--add songs ```
--remove songs
--print songs
--play songs
+* Add Songs
+* Remove Songs
+* Print Songs List
+* Play Songs
 
 # Testing 
 ![main1](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/Main/image%201.PNG)
