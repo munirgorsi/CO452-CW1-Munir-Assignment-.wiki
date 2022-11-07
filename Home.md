@@ -1,8 +1,10 @@
 # Welcome to the CO452-CW1-Munir-Assignment- wiki!
+Muhammad Munir 
+student ID: 22202969
 
 # Introduction 
 
-This is the app store the songs
+This is the app to store the songs
 
 # Features
 
