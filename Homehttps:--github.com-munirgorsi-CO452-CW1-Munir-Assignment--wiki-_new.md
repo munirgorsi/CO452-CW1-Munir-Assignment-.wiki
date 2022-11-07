@@ -8,7 +8,7 @@ This is the app to store the songs
 
 # Features
 
--add songs
+-add songs ```
 -remove songs
 -print songs
 -play songs
