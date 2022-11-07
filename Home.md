@@ -20,7 +20,10 @@ This is the app to store the songs
 ![main4](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/Main/image%204.PNG)
 ![main5](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/Main/image%205.PNG)
 
-#commits
+# commits
 
 ![1](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/comments/1.PNG)
+![2](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/comments/2.PNG)
+![3](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/comments/3.PNG)
+![4](https://github.com/munirgorsi/CO452-CW1-Munir-Assignment-/blob/main/images/comments/4.PNG)
 
